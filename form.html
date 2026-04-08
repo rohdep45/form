@@ -1,0 +1,117 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>signup</title>
+ </head>
+ <style>
+ *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg,#dbeafe,#f0f9ff);
+            font-family: Arial, sans-serif;
+        }
+
+        form{
+            width: 430px;
+            padding: 20px;
+            border-radius: 20px;
+            background: #e0e5ec;
+            box-shadow: 10px 10px 20px #babecc,
+                        -10px -10px 20px #ffffff;
+            transition: 0.5s;
+        }
+
+        form:hover{
+            transform: translateY(-5px);
+        }
+
+        h1{
+            margin-bottom: 20px;
+            color: #333;
+            text-align: center;
+        }
+
+        label{
+            display: block;
+            margin-top: 10px;
+            font-size: 14px;
+            color: #555;
+        }
+
+        input{
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 10px;
+            border: none;
+            outline: none;
+            background: #e0e5ec;
+            box-shadow: inset 5px 5px 10px #babecc, 
+                        inset -5px -5px 10px #ffffff;
+        }
+
+        input:focus{
+            box-shadow: inset 2px 2px 5px #babecc,
+                        inset -2px -2px 5px #ffffff;
+        }
+
+        button{
+            width: 100%;
+            margin-top: 20px;
+            padding: 10px;
+            border-radius: 10px;
+            border: none;
+            background: #4ade80;
+            color: white;
+            cursor: pointer;
+            font-size: 16px;
+            box-shadow: 5px 5px 10px #babecc,
+                        -5px -5px 10px #ffffff;
+        }
+
+        button:active{
+            transform: scale(0.97);
+        }
+        .signup p{
+            margin-top: 15px;
+            text-align: center;
+            font-size: 14px;
+            color: #555;
+        
+        }
+    </style>
+ <body>
+    <div class="signup">
+        <!-- <div class="close">x</div> -->
+        <!-- <h1>REGITRATION FORM </h1> -->
+        <!-- <form action=""> -->
+            <form action="https://api.web3forms.com/submit" method="POST">
+    <!-- Replace with your Access Key -->
+            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+            <h1>Registration Form</h1>
+            <label for="">Name:</label>
+            <input type="text" name="name" id="name" placeholder="Enter your name "><br><br>
+            <label for="mobile">Mobile No:</label>
+            <input type="text" name="name" id="name" placeholder="Enter your Mobile No."><br><br>
+            <label for="email">Email:</label>
+            <input type="text" name="name" id="name" placeholder="Enter your Email"><br><br>
+            <label for="Passward">Passward:</label>
+            <input type="text" name="name" id="name" placeholder="Enter your Passward"><br><br>
+            <button type="submit">Sign Up </button>
+            <p>Already have an Account?<a href="signin.html"></a></p>
+        </form>
+
+    </div>
+ </body>
+ </html>
